@@ -9,11 +9,11 @@
 
 // Defining receiver MAC addresses
 const char* receiverMACAddresses[] = {
-    // "2c:bc:bb:07:f6:89",
-    // "24:dc:c3:43:6a:d5",
+    // "2c:bc:bb:07:f6:87",
+    // "24:dc:c3:43:6a:d7",
     "2c:bc:bb:07:f6:86", // Bike
-    // "08:a6:f9:ae:2f:07"
-    // "2c:bc:bb:08:f6:82"
+    // "08:a6:f9:ae:2f:87"
+    // "2c:bc:bb:08:f6:87"
     "08:a4:f7:ae:2b:a4"//Remote
 };
 const int numReceivers = sizeof(receiverMACAddresses) / sizeof(receiverMACAddresses[0]);
