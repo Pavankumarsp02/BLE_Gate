@@ -19,7 +19,8 @@ BLE Receiver (Gate Unit):
 • After opening, the gate remains open for a fixed time (e.g., 15 seconds) and then automatically closes.
 
 Key Features: 
-✅ Vehicle-Type Specific Behavior: Partial or full gate opening based on the authorized MAC address classification (bike vs. car). ✅ Custom ESP32 PCB: Designed for compact integration into vehicle systems with minimal power consumption. 
+✅ Vehicle-Type Specific Behavior: Partial or full gate opening based on the authorized MAC address classification (bike vs. car).
+✅ Custom ESP32 PCB: Designed for compact integration into vehicle systems with minimal power consumption. 
 ✅ Low Power BLE Operation: Transmitter is powered only when the vehicle switch is triggered, conserving battery. 
 ✅ Secure Access Control: Only vehicles with authorized MAC addresses can activate the gate. 
 ✅ Fully Automated: No need for remotes, RFID cards, or smartphone apps—just a button press within a vehicle.
